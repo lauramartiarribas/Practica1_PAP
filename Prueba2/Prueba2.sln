@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36631.11
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Prueba2", "Prueba2\Prueba2.vcxproj", "{F45A544D-924F-49F3-BC6C-6AD9B9F9BF98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F45A544D-924F-49F3-BC6C-6AD9B9F9BF98}.Debug|x64.ActiveCfg = Debug|x64
+		{F45A544D-924F-49F3-BC6C-6AD9B9F9BF98}.Debug|x64.Build.0 = Debug|x64
+		{F45A544D-924F-49F3-BC6C-6AD9B9F9BF98}.Release|x64.ActiveCfg = Release|x64
+		{F45A544D-924F-49F3-BC6C-6AD9B9F9BF98}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {29A74510-4FFF-4CA0-9D70-780DDDA96263}
+	EndGlobalSection
+EndGlobal
